@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Percorso didattico interattivo su Montesquieu, la separazione dei poteri e la libertà politica.">
+<title>Montesquieu – Il potere sotto controllo</title>
+<style>
+:root{--bg:#101827;--panel:#19263a;--panel2:#243650;--ink:#f4f6fb;--muted:#c5cfdd;--gold:#e9c27b;--line:#455873;--green:#9be0b8;--red:#ffaaaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(150deg,#0d1625,#17243a 60%,#101827);color:var(--ink);font:16px/1.68 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:66px 20px 55px;text-align:center;background:radial-gradient(ellipse at top,#405674 0,transparent 68%)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:.8rem;font-weight:800}
+h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.02;margin:15px auto;max-width:950px;letter-spacing:-.04em}
+header p{max-width:760px;margin:12px auto;color:var(--muted);font-size:1.12rem}
+nav{position:sticky;top:0;z-index:10;background:#0e1725ed;backdrop-filter:blur(12px);border-block:1px solid var(--line);display:flex;gap:5px;overflow-x:auto;padding:9px max(12px,calc((100% - 1120px)/2))}
+nav a{white-space:nowrap;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:22px;font-size:.9rem}nav a:hover,nav a:focus{background:var(--panel2)}
+main{max-width:1100px;margin:auto;padding:24px 18px 65px}
+section{margin:26px 0;padding:clamp(19px,3vw,30px);background:#19263af0;border:1px solid var(--line);border-radius:20px;scroll-margin-top:76px;box-shadow:0 12px 35px #0002}
+h2{font-size:1.8rem;line-height:1.2;color:var(--gold);margin:0 0 17px}h3{font-size:1.17rem;color:#f2d69f;margin:18px 0 7px}p{margin:9px 0}.lead{font-size:1.12rem}.muted,.small{color:var(--muted)}.small{font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--panel2);padding:17px;border-radius:14px;border:1px solid #536781}
+.card h3{margin:0 0 8px}.tag{display:inline-block;background:var(--gold);color:#241b0d;font-size:.78rem;font-weight:800;border-radius:20px;padding:3px 10px}
+.timeline{border-left:2px solid var(--gold);padding-left:20px;margin:12px 0 8px 8px}.timeline p{position:relative;margin:0 0 17px}.timeline p:before{content:"";position:absolute;left:-27px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.quote{border-left:4px solid var(--gold);padding:13px 18px;background:#263750;border-radius:0 12px 12px 0;font-style:italic}
+table{width:100%;border-collapse:collapse;margin:13px 0}td,th{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:#2b3e59}
+.diagram{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.branch{background:#2b3e59;border:1px solid #6b7c94;border-radius:14px;padding:17px;text-align:center}.branch strong{display:block;color:var(--gold);font-size:1.08rem}.branch span{display:block;color:var(--muted);font-size:.92rem}
+button{border:0;border-radius:10px;padding:11px 16px;background:var(--gold);color:#241b0d;font-weight:800;cursor:pointer;margin:5px 5px 5px 0}button:hover{filter:brightness(1.08)}button:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
+.option{display:block;width:100%;text-align:left;background:#2b3e59;color:var(--ink);border:1px solid #596e8b;font-weight:500;margin:8px 0}.option.correct{border-color:var(--green);background:#174632}.option.wrong{border-color:var(--red);background:#512b35}
+.feedback{min-height:28px;color:var(--gold);font-weight:700;margin:8px 0}.quizq{padding:15px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border:0}
+details{background:#25364e;border:1px solid var(--line);padding:13px 16px;border-radius:12px;margin:10px 0}summary{cursor:pointer;font-weight:750;color:#f0d49e}
+a{color:#f0cb87}.pill{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:4px 10px;margin:3px;color:var(--muted);font-size:.85rem}
+footer{text-align:center;color:var(--muted);padding:30px;border-top:1px solid var(--line)}
+@media(max-width:650px){section{padding:18px}.diagram{grid-template-columns:1fr}td,th{padding:7px;font-size:.9rem}nav a{padding:8px;font-size:.82rem}}
+@media print{body{background:white;color:#111}section{break-inside:avoid;background:white;color:#111;border:1px solid #aaa;box-shadow:none}h2,h3{color:#333}nav,button{display:none}header{background:white;color:#111}header p,.muted,.small{color:#333}}
+
+/* RESTYLING: estetica editoriale del Settecento / Illuminismo */
+:root{--bg:#e9d4ad;--panel:#f4e4c4;--panel2:#ead2a6;--ink:#382313;--muted:#71583c;--gold:#a66a25;--line:#b58a54;--green:#466a3c;--red:#9c4032}
+html{scroll-padding-top:82px}
+body{background-color:#d8bd8d;background-image:radial-gradient(ellipse at 18% 12%,#fff4d8aa 0,transparent 42%),radial-gradient(ellipse at 82% 78%,#b58a4a22 0,transparent 48%),repeating-linear-gradient(0deg,#7c552008 0,#7c552008 1px,transparent 1px,transparent 5px);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{position:relative;overflow:hidden;padding:74px 20px 62px;background:linear-gradient(90deg,#4a2c16ee,#70451fdd),repeating-linear-gradient(45deg,#8b5a2b 0,#8b5a2b 2px,#6d421f 2px,#6d421f 5px);color:#f7e7c7;border-bottom:5px double #c49a5b}
+header:before,header:after{content:'❧';position:absolute;color:#d4ad6d88;font-size:110px;top:15px;line-height:1}
+header:before{left:4%}header:after{right:4%;transform:scaleX(-1)}
+.eyebrow{color:#e5c58b;letter-spacing:.16em;font-family:Georgia,serif;font-variant:small-caps;font-size:.95rem}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:.015em;text-shadow:2px 3px 0 #2c170b;font-size:clamp(2.8rem,8vw,5.4rem)}
+header p{color:#f1dfbd}header .lead{font-family:Georgia,serif;font-style:italic;font-size:1.35rem}
+.pill{border-color:#c49a5b;color:#f4dfb8;background:#5a371d88}
+nav{background:#3d2414f5;border-block:2px solid #b98a4b;box-shadow:0 4px 12px #42270c33}
+nav a{font-family:Georgia,serif;color:#f5e5c6;border-radius:2px;padding:10px 13px}nav a:hover,nav a:focus{background:#80552b;color:#fff4d8}
+main{max-width:1120px}
+section{position:relative;background:linear-gradient(145deg,#f8ebd0f5,#ead4aaF5);border:1px solid #b58a54;border-radius:4px;box-shadow:0 5px 16px #56381922,inset 0 0 28px #b58a5418}
+section:before{content:'✦';position:absolute;top:9px;right:13px;color:#b58a54;font-size:16px;opacity:.8}
+h2{font-family:Georgia,'Times New Roman',serif;color:#70431f;font-weight:600;border-bottom:1px solid #c6a16c;padding-bottom:11px}
+h2:after{content:'  ❧';color:#a66a25;font-size:.9em}
+h3{font-family:Georgia,'Times New Roman',serif;color:#70431f}
+.card{background:linear-gradient(135deg,#f8ebd0,#e8d0a4);border:1px solid #c19a62;border-radius:4px;box-shadow:inset 0 0 18px #9a6c3210}
+.tag{background:#6e421f;color:#f8e7c4;border-radius:2px;font-family:Georgia,serif;font-variant:small-caps;letter-spacing:.04em}
+.timeline{border-left:2px solid #a66a25}.timeline p:before{background:#a66a25;box-shadow:0 0 0 3px #f1dfbd}
+.quote{background:#ead4aa;border-left:4px solid #9a642b;color:#4b2d17;border-radius:2px;box-shadow:inset 0 0 18px #9a6c3218}
+table{border-color:#b58a54}td,th{border-color:#b58a54}th{background:#6d4526;color:#fff0d0}
+.diagram .branch{background:#ead5ad;border:1px solid #ae824a;border-radius:3px}.branch strong{color:#70431f}.branch span{color:#71583c}
+button{background:linear-gradient(#98652f,#633b1b);color:#fff0d0;border:1px solid #b98b50;border-radius:3px;box-shadow:0 2px 4px #4c2b1428;font-family:Georgia,serif;font-weight:700}button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.option{background:#f0dfbd;color:#422817;border:1px solid #bd9862;border-radius:3px}.option.correct{background:#dce7cf;color:#29431f;border-color:#78945e}.option.wrong{background:#f0d2c8;color:#70291f;border-color:#b66c5f}
+.feedback{color:#80501f}.quizq{border-color:#c9a878}
+details{background:#f0dfbd;border:1px solid #c19a62;border-radius:3px}summary{color:#70431f}
+a{color:#80501f}a:hover{color:#a66a25}
+footer{background:#3d2414;color:#f0dcb8;border-top:4px double #b98a50;font-family:Georgia,serif}
+@media(max-width:650px){header{padding:55px 17px 42px}header:before,header:after{font-size:58px;top:8px}nav{padding:7px}section{border-radius:3px}h1{font-size:clamp(2.5rem,12vw,4rem)}}
+@media print{body{background:white;color:#111}header,footer{background:white;color:#111;border-color:#777}header p,.muted,.small{color:#333}nav{background:white}nav a{color:#111}section,.card{background:white;color:#111;box-shadow:none}h2,h3{color:#333}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">Progetto individuale · Filosofia ed Educazione civica</div>
+ <h1>MONTESQUIEU</h1>
+ <p class="lead"><b>Il potere sotto controllo</b></p>
+ <p>Separazione dei poteri, libertà politica e Stato di diritto: scopri il pensiero di uno dei protagonisti dell'Illuminismo e perché le sue idee sono ancora importanti.</p>
+ <span class="pill">Biografia</span><span class="pill">Opere</span><span class="pill">Filosofia</span><span class="pill">Cittadinanza</span><span class="pill">Quiz</span>
+</header>
+<nav aria-label="Navigazione principale">
+<a href="#vita">Biografia</a><a href="#opere">Opere</a><a href="#idee">Idee principali</a><a href="#influenza">Influenza</a><a href="#oggi">Oggi</a><a href="#dialogo">Dialogo</a><a href="#quiz">Quiz</a><a href="#fonti">Fonti</a>
+</nav>
+<main>
+<section id="vita">
+<h2>1. Scheda biografica</h2>
+<p class="lead"><b>Charles-Louis de Secondat, barone di La Brède e di Montesquieu</b> (1689–1755) è stato un filosofo, magistrato e scrittore francese dell'Illuminismo. È ricordato soprattutto per aver elaborato una teoria della distribuzione dei poteri dello Stato, pensata per proteggere la libertà ed evitare il dispotismo.</p>
+<div class="grid">
+ <div class="card"><span class="tag">Nascita</span><h3>18 gennaio 1689</h3><p>Castello di La Brède, vicino a Bordeaux, in Francia.</p></div>
+ <div class="card"><span class="tag">Morte</span><h3>10 febbraio 1755</h3><p>Parigi, in Francia, all'età di 66 anni.</p></div>
+ <div class="card"><span class="tag">Professioni</span><h3>Magistrato e filosofo</h3><p>Si occupò di diritto, storia, politica, società e istituzioni.</p></div>
+</div>
+<h3>Formazione ed esperienze di vita</h3>
+<p>Crebbe in una famiglia nobile della regione di Bordeaux. Studiò al Collège de Juilly, gestito dagli oratoriani, e successivamente diritto all'Università di Bordeaux, conseguendo la formazione giuridica nel 1708. Dopo la morte del padre tornò nella regione natale e nel 1716 ereditò dallo zio il titolo nobiliare e la carica di presidente del Parlamento di Bordeaux, un tribunale con funzioni giudiziarie e amministrative. L'esperienza diretta della giustizia gli permise di osservare il funzionamento delle leggi e delle istituzioni.</p>
+<p>Nel 1721 pubblicò anonimamente <i>Lettere persiane</i>, che ebbero grande successo. Nel 1728 fu eletto all'Académie française e intraprese un viaggio in Europa: visitò diversi paesi e soggiornò in Inghilterra per circa due anni. Qui osservò il sistema politico inglese, che contribuì alla riflessione sulle istituzioni e sulla distribuzione del potere. Tornato in Francia, lavorò a lungo alla sua opera più importante, <i>Lo spirito delle leggi</i>.</p>
+<h3>Contesto storico, politico e culturale</h3>
+<p>Montesquieu visse nel XVIII secolo, durante l'Illuminismo, un movimento culturale che valorizzava ragione, osservazione, confronto e critica delle autorità. La Francia era una monarchia assoluta: il re concentrava un'enorme autorità e la società era organizzata in ordini con privilegi differenti. In Europa circolavano nuove idee su libertà, leggi, tolleranza e limiti del potere. Montesquieu non propose semplicemente di eliminare ogni autorità: cercò un'organizzazione istituzionale capace di impedire che il potere diventasse arbitrario.</p>
+<h3>Rapporti con illuministi e istituzioni</h3>
+<p>Frequentò ambienti intellettuali e accademici, fu membro dell'Académie de Bordeaux e dell'Académie française. Fu contemporaneo di Voltaire, Diderot e d'Alembert e partecipò al clima culturale illuminista, pur seguendo un percorso personale. La sua opera <i>Lo spirito delle leggi</i> fu discussa e criticata; nel 1751 venne inserita nell'Indice dei libri proibiti della Chiesa cattolica. La sua attività di magistrato e i viaggi furono esperienze decisive per il suo pensiero.</p>
+<h3>Linea del tempo</h3>
+<div class="timeline">
+<p><b>1689</b> – Nasce a La Brède, vicino a Bordeaux.</p>
+<p><b>1700–1708</b> – Studia al Collège de Juilly e poi diritto a Bordeaux.</p>
+<p><b>1716</b> – Eredita il titolo di Montesquieu e una carica nel Parlamento di Bordeaux.</p>
+<p><b>1721</b> – Pubblica anonimamente <i>Lettere persiane</i>.</p>
+<p><b>1728–1731</b> – Viaggia in Europa e soggiorna in Inghilterra.</p>
+<p><b>1734</b> – Pubblica <i>Considerazioni sulle cause della grandezza dei Romani e della loro decadenza</i>.</p>
+<p><b>1748</b> – Pubblica <i>Lo spirito delle leggi</i>.</p>
+<p><b>1755</b> – Muore a Parigi.</p>
+</div>
+</section>
+
+<section id="opere">
+<h2>2. Le opere principali</h2>
+<p>Le tre opere seguenti mostrano come Montesquieu passò dalla critica della società e dei costumi allo studio della storia e alla riflessione sistematica sulle leggi e sulle istituzioni.</p>
+<div class="card">
+<span class="tag">1721 · Romanzo epistolare</span><h3>Lettere persiane</h3>
+<p><b>Genere e argomento:</b> romanzo composto da lettere immaginarie scambiate da due viaggiatori persiani, Usbek e Rica, durante il loro soggiorno in Europa.</p>
+<p><b>Contenuto essenziale:</b> attraverso lo sguardo di stranieri, Montesquieu descrive e mette in discussione la società francese, la religione, la politica, le mode, i privilegi e i comportamenti. Il confronto con un'altra cultura fa apparire meno naturali le abitudini europee.</p>
+<p><b>Idee fondamentali:</b> relatività dei costumi, critica dell'intolleranza e dell'autorità arbitraria, importanza di osservare la società da prospettive diverse. La vicenda di Roxana mette inoltre in scena il conflitto tra libertà personale e dominio dispotico.</p>
+<p><b>Importanza:</b> è un esempio della critica illuminista realizzata attraverso ironia e confronto culturale; invita il lettore a non accettare automaticamente tradizioni e autorità.</p>
+</div>
+<div class="card">
+<span class="tag">1734 · Saggio storico-politico</span><h3>Considerazioni sulle cause della grandezza dei Romani e della loro decadenza</h3>
+<p><b>Genere e argomento:</b> saggio di interpretazione storica dedicato all'ascesa e al declino di Roma.</p>
+<p><b>Contenuto essenziale:</b> Montesquieu analizza le vicende romane cercando cause politiche, militari, sociali e istituzionali. Non spiega la storia con un unico evento o con il destino, ma osserva il rapporto tra istituzioni, comportamenti e circostanze.</p>
+<p><b>Idee fondamentali:</b> la grandezza di uno Stato dipende anche dalle sue istituzioni, dai costumi civici e dalla capacità di mantenere un equilibrio; l'espansione e il cambiamento possono contribuire alla crisi delle strutture che avevano sostenuto la potenza.</p>
+<p><b>Importanza:</b> mostra il metodo storico-comparativo di Montesquieu e la sua attenzione alle cause concrete dei fenomeni politici. La storia diventa uno strumento per comprendere anche il presente.</p>
+</div>
+<div class="card">
+<span class="tag">1748 · Trattato di filosofia politica e giuridica</span><h3>Lo spirito delle leggi</h3>
+<p><b>Genere e argomento:</b> grande trattato che studia le leggi, le forme di governo e i rapporti tra istituzioni, società e condizioni storiche.</p>
+<p><b>Contenuto essenziale:</b> Montesquieu confronta diversi ordinamenti e cerca di comprendere come le leggi siano legate alla natura e ai principi dei governi, ai costumi, all'economia, alla geografia e alla storia. Distingue repubblica, monarchia e dispotismo e analizza la libertà politica.</p>
+<p><b>Idee fondamentali:</b> il potere deve limitare il potere; le funzioni legislativa, esecutiva e giudiziaria non devono concentrarsi nella stessa mano. Le leggi devono essere comprese nel contesto della società a cui si riferiscono.</p>
+<p><b>Importanza:</b> è l'opera fondamentale per la teoria della separazione dei poteri e ha influenzato il costituzionalismo moderno, anche se le istituzioni contemporanee hanno sviluppato il principio in forme diverse.</p>
+</div>
+</section>
+
+<section id="idee">
+<h2>3. I temi fondamentali del pensiero</h2>
+<h3>Tema 1 – Separazione dei poteri</h3>
+<p>Per Montesquieu, la libertà politica è in pericolo quando la stessa persona o lo stesso gruppo controlla tutte le funzioni fondamentali dello Stato. Per ridurre il rischio di abuso, le funzioni devono essere affidate a organi distinti, capaci di limitarsi reciprocamente.</p>
+<div class="diagram">
+<div class="branch"><strong>Potere legislativo</strong><span>Fa le leggi. In un sistema rappresentativo è esercitato dal Parlamento.</span></div>
+<div class="branch"><strong>Potere esecutivo</strong><span>Attua le leggi e dirige l'azione di governo.</span></div>
+<div class="branch"><strong>Potere giudiziario</strong><span>Giudica le controversie e applica la legge ai casi concreti.</span></div>
+</div>
+<p><b>Collegamento all'opera:</b> <i>Lo spirito delle leggi</i> (1748), soprattutto il libro XI, in cui Montesquieu collega la libertà alla distribuzione delle funzioni politiche.</p>
+<p><b>Esempio concreto:</b> se il governo potesse scrivere una legge, applicarla e decidere da solo se ha violato quella stessa legge, potrebbe proteggere sé stesso anche quando agisce ingiustamente. La presenza di istituzioni distinte riduce questo rischio.</p>
+<h3>Tema 2 – Libertà politica e sicurezza</h3>
+<p>La libertà politica non significa poter fare qualsiasi cosa. Significa poter vivere con sicurezza entro le leggi, senza temere l'arbitrio del potere. Una persona è più libera quando sa che nessuno può punirla senza regole e procedure stabilite.</p>
+<p><b>Collegamento all'opera:</b> <i>Lo spirito delle leggi</i>. La libertà dipende dall'organizzazione delle istituzioni e dalla certezza delle leggi, non soltanto dalle dichiarazioni di principio.</p>
+<p><b>Esempio concreto:</b> un cittadino accusato di un reato deve poter essere giudicato da un'autorità giudiziaria indipendente, sulla base di norme valide, e non da un ministro che decide personalmente la sua colpevolezza.</p>
+<h3>Tema 3 – Le leggi e il contesto della società</h3>
+<p>Montesquieu sostiene che le leggi non si comprendono isolandole dalla realtà. Sono in relazione con la forma di governo, i costumi, l'economia, la storia, la geografia e le condizioni di una società. Per questo studia e confronta ordinamenti diversi, evitando di considerare un solo modello valido in ogni luogo e tempo.</p>
+<p><b>Collegamento all'opera:</b> <i>Lo spirito delle leggi</i>, che esamina i rapporti tra norme, istituzioni e condizioni sociali; anche le <i>Lettere persiane</i> mostrano come il confronto tra culture aiuti a mettere in discussione le proprie abitudini.</p>
+<p><b>Esempio concreto:</b> una norma pensata per una grande città non sempre funziona allo stesso modo in un piccolo comune: prima di applicarla occorre studiare il contesto e gli effetti concreti.</p>
+<h3>Un concetto da ricordare: le forme di governo</h3>
+<table><thead><tr><th>Forma di governo</th><th>Caratteristica secondo Montesquieu</th><th>Principio che la anima</th></tr></thead><tbody>
+<tr><td>Repubblica</td><td>Il potere appartiene al popolo nel suo insieme o a una parte di esso.</td><td>Virtù politica, cioè attenzione al bene comune e alle leggi.</td></tr>
+<tr><td>Monarchia</td><td>Governa una sola persona secondo leggi fisse e istituzioni.</td><td>Onore, inteso come ruolo e senso del rango nella società.</td></tr>
+<tr><td>Dispotismo</td><td>Una sola persona governa senza leggi stabili e secondo la propria volontà.</td><td>Paura.</td></tr>
+</tbody></table>
+<div class="quote">Idea-chiave da ricordare: la libertà è protetta quando il potere incontra limiti e contrappesi, invece di concentrarsi senza controllo.</div>
+</section>
+
+<section id="influenza">
+<h2>4. L'influenza sulla civiltà occidentale</h2>
+<p class="lead">Il contributo più noto di Montesquieu è aver reso centrale il problema di come organizzare il potere affinché non diventi arbitrario. La sua riflessione è diventata un riferimento per il costituzionalismo e per il principio dello Stato di diritto.</p>
+<div class="grid">
+<div class="card"><h3>Costituzionalismo</h3><p>L'idea che chi governa debba essere sottoposto a regole e limiti costituzionali, e non possa esercitare un potere illimitato.</p></div>
+<div class="card"><h3>Separazione dei poteri</h3><p>La distinzione tra organi legislativi, esecutivi e giudiziari è entrata nel linguaggio e nell'organizzazione di molte democrazie.</p></div>
+<div class="card"><h3>Stato di diritto</h3><p>Le autorità devono agire secondo norme pubbliche e procedure, e i cittadini devono poter contare su garanzie giuridiche.</p></div>
+<div class="card"><h3>Libertà individuale</h3><p>La libertà richiede istituzioni che impediscano l'arbitrio e rendano controllabile l'esercizio del potere.</p></div>
+</div>
+<h3>Dalle idee del filosofo agli sviluppi successivi</h3>
+<p>Montesquieu non ha scritto le costituzioni moderne e non ha inventato da solo ogni forma di separazione istituzionale. Ha però fornito un'elaborazione influente del principio secondo cui il potere deve essere distribuito e bilanciato. I costituenti statunitensi del 1787 conoscevano il suo pensiero e ne furono influenzati; nel tempo il principio è stato ripreso e adattato in molti ordinamenti.</p>
+<p>Nelle democrazie contemporanee la separazione non significa isolamento assoluto: esistono controlli reciproci, procedure di nomina, responsabilità politiche e garanzie di indipendenza. Le forme concrete cambiano da Stato a Stato.</p>
+<h3>Perché sarebbe difficile comprendere il presente senza Montesquieu?</h3>
+<p>Sarebbe più difficile capire perché il Parlamento non dovrebbe essere subordinato completamente al governo, perché i giudici devono poter decidere senza ordini politici, perché una costituzione pone limiti ai governanti e perché il controllo del potere è una condizione della libertà. Montesquieu offre strumenti per capire che la democrazia non consiste soltanto nel votare: richiede istituzioni, regole e contrappesi.</p>
+</section>
+
+<section id="oggi">
+<h2>5. Collegamenti con il presente ed Educazione civica</h2>
+<div class="card">
+<span class="tag">Caso attuale 1</span><h3>Concentrazione del potere politico</h3>
+<p><b>Problema:</b> che cosa succede se un governo riesce a controllare contemporaneamente chi approva le leggi e chi dovrebbe giudicare l'operato delle istituzioni?</p>
+<p><b>Collegamento con Montesquieu:</b> la concentrazione delle funzioni aumenta il rischio di abuso. La separazione e i controlli reciproci rendono più difficile che un potere agisca senza limiti.</p>
+<p><b>Educazione civica:</b> conoscere la Costituzione, il ruolo del Parlamento, del Governo e della magistratura aiuta i cittadini a riconoscere l'importanza dei contrappesi democratici.</p>
+</div>
+<div class="card">
+<span class="tag">Caso attuale 2</span><h3>Indipendenza della magistratura e diritti dei cittadini</h3>
+<p><b>Problema:</b> un cittadino può ottenere un processo equo se chi governa può ordinare ai giudici come decidere?</p>
+<p><b>Collegamento con Montesquieu:</b> la funzione giudiziaria deve essere distinta dal potere politico, così che le decisioni siano basate sulla legge e non sulla convenienza di chi governa.</p>
+<p><b>Educazione civica:</b> l'indipendenza dei giudici, il diritto alla difesa e il principio di uguaglianza davanti alla legge sono garanzie fondamentali dello Stato di diritto.</p>
+</div>
+<p class="small"><b>Attenzione:</b> questi sono collegamenti contemporanei ricavati dal ragionamento di Montesquieu. Non gli attribuiamo opinioni su eventi, partiti o tecnologie moderne che non poteva conoscere.</p>
+</section>
+
+<section id="dialogo">
+<h2>6. Parla con Montesquieu</h2>
+<p>Scegli una delle domande già preparate e leggi la risposta. Le domande affrontano i punti più importanti della sua vita e del suo pensiero.</p>
+<div class="grid" id="presetQuestions">
+  <div class="card"><h3>La libertà</h3><button type="button" onclick="quickAsk(0)">Che cosa significa per te la libertà politica?</button></div>
+  <div class="card"><h3>La separazione dei poteri</h3><button type="button" onclick="quickAsk(1)">Perché è importante dividere i poteri dello Stato?</button></div>
+  <div class="card"><h3>Le leggi</h3><button type="button" onclick="quickAsk(2)">Da che cosa dipendono le leggi di una società?</button></div>
+  <div class="card"><h3>Le opere</h3><button type="button" onclick="quickAsk(3)">Quali sono le tue opere più importanti?</button></div>
+  <div class="card"><h3>La tua vita</h3><button type="button" onclick="quickAsk(4)">Chi eri e quali esperienze hanno influenzato il tuo pensiero?</button></div>
+  <div class="card"><h3>Le forme di governo</h3><button type="button" onclick="quickAsk(5)">Quali forme di governo hai individuato?</button></div>
+  <div class="card"><h3>Il mondo di oggi</h3><button type="button" onclick="quickAsk(6)">Perché le tue idee sono ancora importanti oggi?</button></div>
+  <div class="card"><h3>L'Illuminismo</h3><button type="button" onclick="quickAsk(7)">Che rapporto ha il tuo pensiero con l'Illuminismo?</button></div>
+</div>
+<div id="dialogueHistory" class="card" aria-live="polite" style="margin-top:16px">
+  <b>Montesquieu</b>
+  <p>Benvenuto. Scegli una domanda tra quelle qui sopra: ti risponderò attraverso una simulazione didattica basata sulle mie opere e sulle mie idee.</p>
+</div>
+<button type="button" onclick="resetDialogue()">Ricomincia il dialogo</button>
+<p class="small">Le risposte sono spiegazioni moderne e semplificate del pensiero di Montesquieu, non citazioni letterali né parole pronunciate realmente dal filosofo.</p>
+</section>
+
+<section id="quiz">
+<h2>7. Mettiti alla prova – Quiz interattivo</h2>
+<p>Seleziona una risposta per ogni domanda. Alla fine premi <b>Correggi il quiz</b>: vedrai il punteggio e la spiegazione di tutte le risposte.</p>
+<div id="quizbox"></div>
+<div class="feedback" id="score" aria-live="polite">Hai 8 domande a disposizione. Buon lavoro!</div>
+<button type="button" onclick="gradeQuiz()">Correggi il quiz</button>
+<button type="button" onclick="resetQuiz()">Ricomincia</button>
+</section>
+
+<section id="glossario">
+<h2>8. Glossario essenziale</h2>
+<details><summary>Illuminismo</summary><p>Movimento culturale del XVIII secolo che valorizzava ragione, conoscenza, osservazione e critica delle autorità e delle tradizioni non giustificate.</p></details>
+<details><summary>Dispotismo</summary><p>Forma di governo in cui il potere è concentrato in una sola persona che governa senza limiti e senza leggi stabili.</p></details>
+<details><summary>Separazione dei poteri</summary><p>Principio secondo cui le funzioni legislative, esecutive e giudiziarie devono essere affidate a organi distinti, con controlli reciproci.</p></details>
+<details><summary>Stato di diritto</summary><p>Ordinamento in cui anche chi governa è sottoposto alla legge e l'esercizio del potere è regolato da norme e garanzie.</p></details>
+<details><summary>Costituzionalismo</summary><p>Insieme di idee e istituzioni che mirano a limitare il potere politico attraverso una costituzione e garanzie giuridiche.</p></details>
+<details><summary>Contrappesi</summary><p>Meccanismi istituzionali con cui i poteri possono controllarsi e limitarsi reciprocamente per evitare abusi.</p></details>
+</section>
+
+<section id="fonti">
+<h2>9. Bibliografia e sitografia</h2>
+<p>Le informazioni sono state rielaborate per scopi didattici. Per verificare date, opere e interpretazioni, consulta queste fonti di riferimento:</p>
+<ol>
+<li><b>Stanford Encyclopedia of Philosophy</b>, “Baron de Montesquieu, Charles-Louis de Secondat” – biografia, opere e analisi del pensiero politico: <a href="https://plato.stanford.edu/entries/montesquieu/" target="_blank" rel="noopener">plato.stanford.edu/entries/montesquieu</a>.</li>
+<li><b>Cambridge University Press</b>, <i>The Cambridge Companion to Montesquieu</i> – cronologia della vita, formazione, viaggi e pubblicazioni: <a href="https://assets.cambridge.org/97811084/78557/frontmatter/9781108478557_frontmatter.pdf" target="_blank" rel="noopener">cronologia Cambridge</a>.</li>
+<li><b>Cambridge University Press</b>, “Montesquieu’s Spirit of the Laws” – sintesi dei contributi dell'opera alla filosofia politica: <a href="https://www.cambridge.org/core/books/abs/key-texts-of-political-philosophy/montesquieus-spirit-of-the-laws/E2CB5F96ECDB9C1B2D6F6B452C0889D9" target="_blank" rel="noopener">capitolo Cambridge</a>.</li>
+<li><b>Opera primaria:</b> Montesquieu, <i>De l'esprit des lois</i> (1748), in particolare libro XI, per la riflessione sulla costituzione e sulla distribuzione dei poteri.</li>
+<li><b>Opere primarie:</b> Montesquieu, <i>Lettres persanes</i> (1721) e <i>Considérations sur les causes de la grandeur des Romains et de leur décadence</i> (1734).</li>
+</ol>
+<p class="small">Le risposte del dialogo e i testi del sito sono parafrasi didattiche, non citazioni testuali. Per questo non sono state inventate citazioni attribuite a Montesquieu.</p>
+</section>
+
+<section>
+<h2>10. Conclusione – Perché Montesquieu è ancora importante?</h2>
+<p class="lead">Montesquieu ci insegna che la libertà non dipende soltanto dalle buone intenzioni di chi governa. Ha bisogno di leggi, istituzioni indipendenti e controlli reciproci. La separazione dei poteri è uno dei principi che aiutano a impedire gli abusi e a proteggere i diritti dei cittadini.</p>
+<div class="quote"><b>La domanda finale della consegna:</b> uno studente che non conosce Montesquieu può usare questo sito per comprenderne il pensiero, mettersi alla prova e capire perché le sue idee sono ancora importanti oggi?<br><br><b>La nostra risposta è sì:</b> il percorso unisce biografia, opere, spiegazioni, esempi attuali, glossario, dialogo simulato e quiz con correzione.</div>
+</section>
+</main>
+<footer>Progetto individuale · Montesquieu<br>Contenuti didattici rielaborati · Sito utilizzabile da computer e smartphone</footer>
+<script>
+const questions=[
+{q:"Qual è il tema politico per cui Montesquieu è soprattutto conosciuto?",a:["La separazione dei poteri","Il contratto sociale","La lotta di classe"],c:0,e:"Montesquieu è noto soprattutto per aver elaborato la teoria della distribuzione dei poteri legislativo, esecutivo e giudiziario."},
+{q:"In quale anno fu pubblicato Lo spirito delle leggi?",a:["1721","1734","1748"],c:2,e:"Lo spirito delle leggi fu pubblicato nel 1748 ed è la sua opera politica più importante."},
+{q:"Quali sono le tre funzioni dello Stato distinte nella sua teoria?",a:["Militare, religiosa, economica","Legislativa, esecutiva, giudiziaria","Comunale, regionale, nazionale"],c:1,e:"Le tre funzioni sono fare le leggi, attuarle e giudicare secondo la legge."},
+{q:"Che cosa intende Montesquieu per libertà politica?",a:["Poter fare qualsiasi cosa","La sicurezza di vivere senza arbitrio, entro le leggi","Non avere alcuna legge"],c:1,e:"La libertà politica è collegata alla sicurezza e alla protezione contro l'arbitrio, non all'assenza di regole."},
+{q:"Quale opera usa due viaggiatori persiani per osservare criticamente la società europea?",a:["Lettere persiane","Lo spirito delle leggi","Considerazioni sui Romani"],c:0,e:"Le Lettere persiane (1721) usano lo sguardo di Usbek e Rica per mettere in discussione abitudini e istituzioni europee."},
+{q:"Perché Montesquieu studiò diversi paesi e ordinamenti?",a:["Per sostenere che tutte le società sono identiche","Per confrontare istituzioni e comprendere il rapporto tra leggi e contesto","Per dimostrare che la geografia non conta"],c:1,e:"Il confronto storico e geografico gli serviva a capire come le leggi si rapportano alle condizioni di ciascuna società."},
+{q:"Quale rischio nasce quando tutti i poteri sono concentrati nella stessa autorità?",a:["Un maggiore controllo democratico","L'eliminazione automatica dei conflitti","L'abuso e l'arbitrio del potere"],c:2,e:"La concentrazione rende più facile l'abuso perché manca un controllo indipendente."},
+{q:"Qual è un collegamento attuale corretto con il pensiero di Montesquieu?",a:["L'indipendenza della magistratura","L'invenzione dei social network","La programmazione dei computer"],c:0,e:"L'indipendenza della magistratura richiama la necessità di distinguere la funzione giudiziaria dal potere politico."}
+];
+const selectedAnswers = {};
+let quizSubmitted = false;
+
+function renderQuiz(){
+  const box=document.getElementById('quizbox');
+  box.innerHTML='';
+  questions.forEach((q,i)=>{
+    const wrap=document.createElement('div');
+    wrap.className='quizq';
+    const title=document.createElement('p');
+    const strong=document.createElement('b');
+    strong.textContent=(i+1)+'. '+q.q;
+    title.appendChild(strong);
+    wrap.appendChild(title);
+    q.a.forEach((answer,j)=>{
+      const label=document.createElement('label');
+      label.style.cssText='display:flex;align-items:flex-start;gap:10px;padding:10px 12px;margin:7px 0;background:#2b3e59;border:1px solid #596e8b;border-radius:10px;cursor:pointer';
+      const radio=document.createElement('input');
+      radio.type='radio';radio.name='question-'+i;radio.value=String(j);
+      radio.checked=selectedAnswers[i]===j;
+      radio.disabled=quizSubmitted;
+      radio.addEventListener('change',()=>{selectedAnswers[i]=j;});
+      const text=document.createElement('span');text.textContent=answer;
+      label.append(radio,text);
+      wrap.appendChild(label);
+    });
+    const explanation=document.createElement('div');
+    explanation.className='feedback explain';
+    explanation.id='explain-'+i;
+    wrap.appendChild(explanation);
+    box.appendChild(wrap);
+  });
+}
+function gradeQuiz(){
+  if(quizSubmitted){document.getElementById('score').textContent='Hai già corretto questo tentativo. Premi “Ricomincia” per ripetere il quiz.';return;}
+  const unanswered=questions.filter((q,i)=>selectedAnswers[i]===undefined).length;
+  if(unanswered>0){document.getElementById('score').textContent='Ti mancano ancora '+unanswered+' risposte. Completa tutte le domande prima della correzione.';return;}
+  let score=0;
+  questions.forEach((q,i)=>{
+    const correct=selectedAnswers[i]===q.c;
+    if(correct)score++;
+    const explanation=document.getElementById('explain-'+i);
+    explanation.textContent=(correct?'✓ Corretto. ':'✗ Risposta errata. La risposta giusta è: '+q.a[q.c]+'. ')+q.e;
+    explanation.style.color=correct?'#9be0b8':'#ffaaaa';
+    const radios=document.querySelectorAll('input[name="question-'+i+'"]');
+    radios.forEach(r=>r.disabled=true);
+  });
+  quizSubmitted=true;
+  const percent=Math.round(score/questions.length*100);
+  document.getElementById('score').textContent='Risultato: '+score+' / '+questions.length+' ('+percent+'%). '+(score===8?'Eccellente!':score>=6?'Molto bene!':score>=4?'Buon inizio: ripassa le spiegazioni.':'Rileggi il sito e riprova: puoi migliorare!');
+}
+function resetQuiz(){
+  for(const key in selectedAnswers)delete selectedAnswers[key];
+  quizSubmitted=false;renderQuiz();
+  document.getElementById('score').textContent='Quiz azzerato. Puoi ricominciare!';
+}
+const presetDialogue=[
+{q:"Che cosa significa per te la libertà politica?",a:"La libertà politica non consiste nel fare tutto ciò che si desidera. È la sicurezza di poter vivere secondo leggi che proteggono da decisioni arbitrarie. Le istituzioni devono impedire che il potere diventi abuso."},
+{q:"Perché è importante dividere i poteri dello Stato?",a:"Il potere deve limitare il potere. Se chi fa le leggi, chi le applica e chi giudica le controversie fosse la stessa autorità, la libertà sarebbe in pericolo. Per questo le funzioni legislative, esecutive e giudiziarie devono essere distinte e bilanciarsi."},
+{q:"Da che cosa dipendono le leggi di una società?",a:"Le leggi sono legate alla realtà delle società: alla loro forma di governo, ai costumi, all'economia, alla storia e anche alle condizioni geografiche. Per comprenderle bisogna studiare e confrontare i diversi contesti."},
+{q:"Quali sono le tue opere più importanti?",a:"Tra le mie opere principali ci sono Lettere persiane (1721), Considerazioni sulle cause della grandezza dei Romani e della loro decadenza (1734) e Lo spirito delle leggi (1748). In quest'ultima sviluppo la riflessione sulle forme di governo, sulle leggi e sulla distribuzione dei poteri."},
+{q:"Chi eri e quali esperienze hanno influenzato il tuo pensiero?",a:"Mi chiamo Charles-Louis de Secondat, barone di La Brède e di Montesquieu. Nacqui in Francia nel 1689 e morii a Parigi nel 1755. Fui magistrato, viaggiatore e filosofo dell'Illuminismo. Il lavoro nella magistratura e i viaggi in Europa contribuirono alla mia riflessione sulle istituzioni."},
+{q:"Quali forme di governo hai individuato?",a:"Ho distinto tre forme di governo: repubblica, monarchia e dispotismo. Nella mia analisi ciascuna è caratterizzata da un principio diverso: la virtù politica nella repubblica, l'onore nella monarchia e la paura nel dispotismo."},
+{q:"Perché le tue idee sono ancora importanti oggi?",a:"Le mie idee sono ancora utili per capire perché le democrazie distribuiscono le funzioni dello Stato e prevedono controlli. Oggi il principio si ritrova, con forme diverse, nelle costituzioni e nelle garanzie dello Stato di diritto."},
+{q:"Che rapporto ha il tuo pensiero con l'Illuminismo?",a:"L'Illuminismo è il movimento culturale del XVIII secolo che valorizza la ragione, l'osservazione e la critica. Il mio lavoro si inserisce in questo clima: confronto le istituzioni e cerco di capire le cause dei fenomeni politici."}
+];
+function quickAsk(index){
+  const item=presetDialogue[index];
+  if(!item)return;
+  addDialogue('Tu',item.q);
+  addDialogue('Montesquieu (simulazione)',item.a);
+}
+function addDialogue(who,message){
+  const history=document.getElementById('dialogueHistory');
+  const entry=document.createElement('div');
+  entry.style.cssText='border-top:1px solid #455873;padding-top:10px;margin-top:10px';
+  const heading=document.createElement('b');heading.textContent=who;
+  const body=document.createElement('p');body.textContent=message;
+  entry.append(heading,body);history.appendChild(entry);
+  entry.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function resetDialogue(){
+  const history=document.getElementById('dialogueHistory');
+  history.innerHTML='<b>Montesquieu</b><p>Benvenuto. Scegli una domanda tra quelle qui sopra: ti risponderò attraverso una simulazione didattica basata sulle mie opere e sulle mie idee.</p>';
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  renderQuiz();
+  const input=document.getElementById('questionInput');
+  if(input)input.addEventListener('keydown',event=>{if(event.key==='Enter')askMontesquieu();});
+});
+</script>
+</body></html>
